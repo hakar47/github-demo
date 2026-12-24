@@ -9,3 +9,5 @@ Sample workflows for the GitHub Actions intro KT.
 | 03-jobs-artifact | Multiple jobs, `needs`, artifacts |
 | 04-environments | Environments, environment secrets, prod approval |
 | 05-pr-ci | CI on pull requests |
+
+Test change for PR CI.
